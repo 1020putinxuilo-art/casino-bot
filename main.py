@@ -65,9 +65,9 @@ async def cmd_casino(message: Message, bot: Bot):
     ])
     
     await message.answer("Добро пожаловать в ULTRA CASINO!", reply_markup=keyboard)
-API_TOKEN = "8745619522:AAGGWltC2FtsI5P0MiAOmJNQ9TRakrgi2es"   
+API_TOKEN = ""   
 
-bot = Bot(token="8745619522:AAGGWltC2FtsI5P0MiAOmJNQ9TRakrgi2es", parse_mode="HTML")
+bot = Bot(token="", parse_mode="HTML")
 dp = Dispatcher()
 
 # ==================== БАЗА ====================
